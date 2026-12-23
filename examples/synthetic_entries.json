@@ -1,0 +1,17 @@
+[
+  {
+    "path": "measurements.csv",
+    "role": "input",
+    "description": "Four invented measurements"
+  },
+  {
+    "path": "summary.json",
+    "role": "output",
+    "description": "Arithmetic summary of invented values"
+  },
+  {
+    "path": "context.txt",
+    "role": "documentation",
+    "description": "Synthetic example context"
+  }
+]

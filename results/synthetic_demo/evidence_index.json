@@ -1,0 +1,27 @@
+{
+  "purpose": "Metadata-only evidence inventory; not scientific claim validation",
+  "records": [
+    {
+      "description": "Synthetic example context",
+      "evidence_id": "E001",
+      "path": "context.txt",
+      "role": "documentation",
+      "sha256": "47489b3e59f61a3544899d79126cc3469e38ae876b3bd821f8d11805acd2f438"
+    },
+    {
+      "description": "Four invented measurements",
+      "evidence_id": "E002",
+      "path": "measurements.csv",
+      "role": "input",
+      "sha256": "3033594483c988b306a57fb15446579be541947ae532a6feb4f8414daf65fbcf"
+    },
+    {
+      "description": "Arithmetic summary of invented values",
+      "evidence_id": "E003",
+      "path": "summary.json",
+      "role": "output",
+      "sha256": "b0e496ac3377738bdb5b3699d82f1abff5af6e8af6780e59e716cdf3f8c872a6"
+    }
+  ],
+  "schema_version": 1
+}
